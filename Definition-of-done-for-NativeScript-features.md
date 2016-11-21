@@ -7,7 +7,7 @@ Each planned issue should have this checklist in Github where it states which pa
 1.  [ ] QSF example (when applicable)
 1.  [ ] Documentation article
 1.  [ ] Test
-2.  [ ] Unit tests
-2.  [ ] UI Tests (when applicabe)
-2.  [ ] Integration Tests (when applicable)
+  2.  [ ] Unit tests
+  2.  [ ] UI Tests (when applicabe)
+  2.  [ ] Integration Tests (when applicable)
 1.  [ ] Blog post (when applicable)
