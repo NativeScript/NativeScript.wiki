@@ -8,6 +8,6 @@ To expand on this list, you can also use the `create` command’s `--template` o
 
 * `tns create MyApp --template tns-template-hello-world`: Creates an app using the [“tns-template-hello-world” package on npm](https://www.npmjs.com/package/tns-template-hello-world).
 * `tns create MyApp --template https://github.com/NativeScript/template-hello-world`: Creates an app using the template code that lives in the repo at <https://github.com/NativeScript/template-hello-world>.
-* `tns create --template ~/path/to/my-template`: Creates an app using the templates that lives at `~/path/to/my-template` on your development machine.
+* `tns create --template ~/path/to/my-template`: Creates an app using the code that lives at `~/path/to/my-template` on your development machine.
 
 > **TIP**: You can [create your own NativeScript templates](https://www.tjvantoll.com/2016/02/22/creating-nativescript-templates/#creating-your-own-templates) for use with the `--template` option.
