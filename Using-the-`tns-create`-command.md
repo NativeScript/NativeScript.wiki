@@ -1,7 +1,7 @@
 Here’s a list of the various ways you can use the NativeScript command-line interface’s `tns create` to start NativeScript apps.
 
 * `tns create MyApp`: Creates an app named “MyApp” using a basic [hello world JavaScript template](https://github.com/nativescript/template-hello-world).
-* `tns create MyApp --tsc`: Creates an app using a basic [hello world TypeScript template(https://github.com/NativeScript/template-hello-world-ts).
+* `tns create MyApp --tsc`: Creates an app using a basic [hello world TypeScript template](https://github.com/NativeScript/template-hello-world-ts).
 * `tns create MyApp --ng`: Creates an app using a simple [TypeScript and Angular template](https://github.com/NativeScript/template-hello-world-ng).
 
 To expand on this list, you can also use the `create` command’s `--template` option to build apps. The `--template` option accepts names of npm packages, paths to GitHub repos, and paths within your local file system. Here are a few examples.
