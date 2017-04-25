@@ -123,7 +123,22 @@ rm -rf node_modules/nativescript-dev-webpack/
 npm i --save-dev nativescript-dev-webpack
 ```
 
+
+
 ## Test Demo Projects
 Run them with "tns run android/ios"
 For testing webpack - use "npm run start-android-bundle"/"npm run start-ios-bundle" scripts.
  
+Update angular dependencies:
+```
+....
+"@angular/common": "~4.0.1",
+"@angular/compiler": "~4.0.1",
+"@angular/core": "~4.0.1",
+"@angular/forms": "~4.0.1",
+"@angular/http": "~4.0.1",
+"@angular/platform-browser": "~4.0.1",
+"@angular/platform-browser-dynamic": "~4.0.1",
+"@angular/router": "~4.0.1",
+"nativescript-angular": "rc",
+```
