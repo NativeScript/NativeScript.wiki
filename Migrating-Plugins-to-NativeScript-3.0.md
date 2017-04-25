@@ -141,6 +141,8 @@ Update angular dependencies:
     "@angular/platform-browser-dynamic": "~4.0.1",
     "@angular/router": "~4.0.1",
     "nativescript-angular": "rc",
+    "rxjs": "~5.3.0",
+    "zone.js": "~0.8.4"
     ...
   }
 ```
