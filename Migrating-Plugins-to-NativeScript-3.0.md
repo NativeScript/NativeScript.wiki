@@ -17,8 +17,8 @@ Update `devDependencies` to `tns-core-modules`, `tns-platform-declarations`(if n
 ```
 "devDependencies": {
    ...
-   "tns-core-modules": ">3.0.0 || ^3.0.0-rc.1",
-   "tns-platform-declarations": ">3.0.0 || ^3.0.0-rc.1",
+   "tns-core-modules": "^3.0.0 || ^3.0.0-rc.1",
+   "tns-platform-declarations": "^3.0.0 || ^3.0.0-rc.1",
    "typescript": "^2.2.2",
    "nativescript-telerik-ui":"^1.7.0" // only if needed
  },
@@ -27,7 +27,7 @@ Update `peerDependencies`. It is recommended to add a peer-dependency to `tns-co
 ```
 "peerDependencies": {
    ...
-   "tns-core-modules": ">3.0.0 || ^3.0.0-rc.1",
+   "tns-core-modules": "^3.0.0 || ^3.0.0-rc.1",
    "nativescript-telerik-ui":"^1.7.0" // only if needed
 }
 ```
