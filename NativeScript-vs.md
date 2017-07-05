@@ -1,6 +1,6 @@
-* NativeScript vs Ionic: https://www.thepolyglotdeveloper.com/2015/11/nativescript-vs-ionic-framework-should-you-switch/
+* NativeScript vs Ionic: http://www.hybridtonative.com/
 
-* NativeScript vs Titanium: http://developer.telerik.com/featured/nativescript-for-appcelerator-developers/
+* NativeScript vs Titanium: https://www.nativescript.org/blog/nativescript-for-the-appcelerator-titanium-developer
 
 * NativeScript vs Xamarin: https://www.nativescript.org/blog/details/nativescript-and-xamarin
 
