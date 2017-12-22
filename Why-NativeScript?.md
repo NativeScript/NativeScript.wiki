@@ -20,6 +20,6 @@ So let’s summarize what the NativeScript framework enables you as of today:
  - Reuse the QA tools for accessibility automation to write tests.
  - Use the latest native platform features to create an amazing native user experience.
  - Code in any IDE of your choice to implement your applications’ code using the [NativeScript framework's CLI](http://npmjs.org/nativescript).
- - Use [Telerik Platform](http://platform.telerik.com) and and the full Visual Studio integration to get a rich development experience. Paid support is also available.
+ - Use [NativeScript Sidekick](https://www.nativescript.org/nativescript-sidekick) to get rich starter templates, verified plugins, cloud builds, and debugging all while using your own preferred IDE and tooling. Paid support is also available.
    
 We hope this gives you a good idea about what you can expect from the NativeScript framework. Check out our [Getting Started Guide](http://docs.nativescript.org/start/getting-started) to get started.
