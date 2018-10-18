@@ -36,7 +36,7 @@ npm i
 ### Update {N} webpack (only if used in your project)
 ```
 npm un nativescript-dev-webpack --save-dev
-npm i nativescript-dev-webpack@next --save-dev
+npm i nativescript-dev-webpack@rc --save-dev
 ./node_modules/.bin/update-ns-webpack --configs --deps
 npm i
 ````
