@@ -18,6 +18,18 @@ tns platform remove android
 tns platform remove ios
 ````
 
+### Update Android SDK
+
+{N} 5.0 will require Android SDK 28.
+You can update it with following steps:
+```
+$ANDROID_HOME/tools/bin/sdkmanager --licenses
+$ANDROID_HOME/tools/bin/sdkmanager "tools"
+$ANDROID_HOME/tools/bin/sdkmanager "platform-tools"
+$ANDROID_HOME/tools/bin/sdkmanager "build-tools;28.0.3"
+$ANDROID_HOME/tools/bin/sdkmanager "platforms;android-28"
+```
+
 ### Update {N} core packages
 ```
 tns platform add ios@rc
@@ -46,16 +58,4 @@ npm un nativescript-ui-listview --save
 npm i nativescript-ui-listview@latest --save
 npm un nativescript-ui-sidedrawer --save
 npm i nativescript-ui-sidedrawer@rc --save
-```
-
-### Update Android SDK
-
-{N} 5.0 will require Android SDK 28.
-You can update it with following steps:
-```
-$ANDROID_HOME/tools/bin/sdkmanager --licenses
-$ANDROID_HOME/tools/bin/sdkmanager "tools"
-$ANDROID_HOME/tools/bin/sdkmanager "platform-tools"
-$ANDROID_HOME/tools/bin/sdkmanager "build-tools;28.0.3"
-$ANDROID_HOME/tools/bin/sdkmanager "platforms;android-28"
 ```
