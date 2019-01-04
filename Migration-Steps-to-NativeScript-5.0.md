@@ -5,18 +5,6 @@
 npm un -g nativescript
 npm i -g nativescript@latest
 ```
-### Navigate to your app
-```
-cd <your-app>
-````
-### Cleanup before upgrade
-```
-rm -rf node_modules
-rm -rf platforms
-rm -rf hooks
-tns platform remove android 
-tns platform remove ios
-````
 
 ### Update Android SDK
 
@@ -29,6 +17,22 @@ $ANDROID_HOME/tools/bin/sdkmanager "platform-tools"
 $ANDROID_HOME/tools/bin/sdkmanager "build-tools;28.0.3"
 $ANDROID_HOME/tools/bin/sdkmanager "platforms;android-28"
 ```
+
+By completing these steps your system should be updated and if you run `tns doctor` it should report that everything is ok and the system is set up to use latest packages. Now, it's time to update your NativeScript applications one at a time.
+
+### Navigate to your app
+```
+cd <your-app>
+````
+
+### Cleanup before upgrade
+```
+tns platform remove android 
+tns platform remove ios
+rm -rf node_modules
+rm -rf platforms
+rm -rf hooks
+````
 
 ### Update {N} core packages
 ```
